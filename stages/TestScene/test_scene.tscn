@@ -343,7 +343,7 @@ hand_skeleton = NodePath("LeftHand/Hand_Nails_L/Armature/Skeleton3D")
 [node name="Hand_Nails_L" parent="XROrigin3D/LeftHand/XRToolsCollisionHand/LeftHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, -0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/LeftHand/XRToolsCollisionHand/LeftHand/Hand_Nails_L/Armature" index="0" unique_id=41342003]
+[node name="Skeleton3D" parent="XROrigin3D/LeftHand/XRToolsCollisionHand/LeftHand/Hand_Nails_L/Armature" index="0" unique_id=1172418462]
 bones/1/rotation = Quaternion(0.32353696, -2.5657986e-05, -0.027220424, 0.9458239)
 bones/2/rotation = Quaternion(-0.04595032, -0.027135657, -0.07525719, 0.99573517)
 bones/3/rotation = Quaternion(0.055640664, 0.010326136, 0.013984742, 0.99829954)
@@ -387,7 +387,7 @@ hand_skeleton = NodePath("RightHand/Hand_Nails_R/Armature/Skeleton3D")
 [node name="Hand_Nails_R" parent="XROrigin3D/RightHand/XRToolsCollisionHand/RightHand" index="0"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0.01, 0.03535534, 0.03535534)
 
-[node name="Skeleton3D" parent="XROrigin3D/RightHand/XRToolsCollisionHand/RightHand/Hand_Nails_R/Armature" index="0" unique_id=1427345927]
+[node name="Skeleton3D" parent="XROrigin3D/RightHand/XRToolsCollisionHand/RightHand/Hand_Nails_R/Armature" index="0" unique_id=348213180]
 bones/1/rotation = Quaternion(0.323537, 2.5658142e-05, 0.027220426, 0.9458239)
 bones/2/rotation = Quaternion(-0.09044407, 0.04151748, 0.16629349, 0.98104167)
 bones/3/rotation = Quaternion(-0.04661986, -0.020970985, -0.010327632, 0.9986392)
@@ -445,7 +445,7 @@ mesh = SubResource("PlaneMesh_k0h4b")
 transform = Transform3D(-8.243216e-08, 0, 2.7557573, 0, 1, 0, -1.885828, 0, -1.2045798e-07, 0, 0.5, -5.054)
 
 [node name="CollisionShape3D" parent="Floor/MeshInstance3D/Node3D/StaticBody3D" parent_id_path=PackedInt32Array(746120545, 1506271358) index="0" unique_id=975481251]
-transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 1, -0.00023579597, -0.0073037148, -0.00040468574)
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, -0.00023579597, -0.0073037148, 0.19228348)
 
 [node name="MeshInstance3D" parent="Floor/MeshInstance3D/Node3D/StaticBody3D" parent_id_path=PackedInt32Array(746120545, 1506271358) index="1" unique_id=976085782]
 transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0, 0, 0.19867875)
@@ -467,6 +467,9 @@ script = ExtResource("17_47urw")
 [node name="Node3D2" parent="." index="7" unique_id=624988632 instance=ExtResource("13_m23fn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2.7557573, -7.063, 0.5, 4.487)
 
+[node name="CollisionShape3D" parent="Node3D2/StaticBody3D" parent_id_path=PackedInt32Array(624988632, 1506271358) index="0" unique_id=975481251]
+transform = Transform3D(1.6452374, 0, 0, 0, 1, 0, 0, 0, 0.88364345, 0.0008544922, 0, -0.011777163)
+
 [node name="MeshInstance3D" parent="Node3D2/StaticBody3D" parent_id_path=PackedInt32Array(624988632, 1506271358) index="1" unique_id=976085782]
 transform = Transform3D(1.627428, 0, 0, 0, 1, 0, 0, 0, 0.9038176, 0, 0, 0)
 mesh = SubResource("BoxMesh_e2yog")
@@ -475,7 +478,7 @@ mesh = SubResource("BoxMesh_e2yog")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2.7557573, 7.098742, 0.5000001, 3.4293993)
 
 [node name="CollisionShape3D" parent="Node3D/StaticBody3D" parent_id_path=PackedInt32Array(774536206, 1506271358) index="0" unique_id=975481251]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0008544922, 0, 0.38080406)
+transform = Transform3D(2.2503433, 0, 0, 0, 1, 0, 0, 0, 1, 0.22478104, 0, 0.39906907)
 
 [node name="MeshInstance3D" parent="Node3D/StaticBody3D" parent_id_path=PackedInt32Array(774536206, 1506271358) index="1" unique_id=976085782]
 transform = Transform3D(1.7525003, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.3895123)
@@ -582,7 +585,7 @@ c) 1003643"
 font_size = 65
 outline_size = 19
 
-[node name="instruction_faceOn2" type="MeshInstance3D" parent="Node3D3/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(1996047347, 1783458438, 28555298, 1755856747) index="5" unique_id=946452680]
+[node name="instruction_faceOn2" type="MeshInstance3D" parent="Node3D3/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(1996047347, 1783458438, 28555298, 861993665) index="5" unique_id=946452680]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.018)
 visible = false
 material_override = SubResource("StandardMaterial3D_gogcg")
@@ -612,7 +615,7 @@ b) 1009
 c) 997"
 font_size = 76
 
-[node name="instruction_faceOn2" type="MeshInstance3D" parent="Node3D4/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(99679489, 1783458438, 28555298, 1755856747) index="5" unique_id=1316176351]
+[node name="instruction_faceOn2" type="MeshInstance3D" parent="Node3D4/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(99679489, 1783458438, 28555298, 861993665) index="5" unique_id=1316176351]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.018)
 visible = false
 material_override = SubResource("StandardMaterial3D_qy60a")
@@ -626,7 +629,7 @@ b) 1021
 c) 971"
 font_size = 80
 
-[node name="instruction_faceOn3" type="MeshInstance3D" parent="Node3D4/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(99679489, 1783458438, 28555298, 1755856747) index="6" unique_id=1049158105]
+[node name="instruction_faceOn3" type="MeshInstance3D" parent="Node3D4/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(99679489, 1783458438, 28555298, 861993665) index="6" unique_id=1049158105]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.018)
 visible = false
 material_override = SubResource("StandardMaterial3D_qy60a")
@@ -692,7 +695,7 @@ script = ExtResource("34_p7sn1")
 [node name="SnapZone" parent="Node3D5/SnapTree" index="2" unique_id=1949691327]
 transform = Transform3D(-0.010149706, 0, 0.9999485, 0, 1, 0, -0.9999485, 0, -0.010149706, 0.2978387, 0.28287137, -1.9073486e-06)
 
-[node name="instruction_face" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 1755856747) index="2" unique_id=1304799058]
+[node name="instruction_face" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 861993665) index="2" unique_id=1530991848]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0004184246, 0.19999999, 0.017999649)
 
 [node name="Label3D" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel/instruction_faceOn" parent_id_path=PackedInt32Array(273482567, 28555298, 1468759084) index="0" unique_id=716625478]
@@ -702,10 +705,10 @@ a) 966120
 b) 1020096
 c) 1001640"
 
-[node name="instruction_housing" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 1755856747) index="4" unique_id=1646014481]
+[node name="instruction_housing" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 861993665) index="4" unique_id=190753169]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0004184246, 0.19999999, 0)
 
-[node name="instruction_faceOn2" type="MeshInstance3D" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 1755856747) index="5" unique_id=767854366]
+[node name="instruction_faceOn2" type="MeshInstance3D" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 861993665) index="5" unique_id=767854366]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.018)
 visible = false
 material_override = SubResource("StandardMaterial3D_qy60a")
@@ -719,7 +722,7 @@ b) 17
 c) 19"
 font_size = 74
 
-[node name="instruction_faceOn3" type="MeshInstance3D" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 1755856747) index="6" unique_id=1155903561]
+[node name="instruction_faceOn3" type="MeshInstance3D" parent="Node3D5/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(273482567, 28555298, 861993665) index="6" unique_id=1155903561]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.018)
 visible = false
 material_override = SubResource("StandardMaterial3D_qy60a")
@@ -747,7 +750,7 @@ a) 398724
 b) 258494
 c) 442283"
 
-[node name="instruction_faceOn2" type="MeshInstance3D" parent="ModularExponentiationMachine/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(522997033, 1430199985, 28555298, 1755856747) index="5" unique_id=52169116]
+[node name="instruction_faceOn2" type="MeshInstance3D" parent="ModularExponentiationMachine/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(522997033, 1430199985, 28555298, 861993665) index="5" unique_id=52169116]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.018)
 visible = false
 material_override = SubResource("StandardMaterial3D_qy60a")
@@ -761,7 +764,7 @@ b) 180017
 c) 355939"
 font_size = 74
 
-[node name="instruction_faceOn3" type="MeshInstance3D" parent="ModularExponentiationMachine/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(522997033, 1430199985, 28555298, 1755856747) index="6" unique_id=1394966545]
+[node name="instruction_faceOn3" type="MeshInstance3D" parent="ModularExponentiationMachine/SnapTree/instruction_panel2/instruction_panel" parent_id_path=PackedInt32Array(522997033, 1430199985, 28555298, 861993665) index="6" unique_id=1394966545]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.018)
 visible = false
 material_override = SubResource("StandardMaterial3D_qy60a")
