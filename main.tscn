@@ -68,4 +68,8 @@ outline_render_priority = 1
 text = "Move either thumbstick left / right"
 outline_size = 6
 
+[node name="StartXR" parent="." index="4"]
+render_target_size_multiplier = 1.2
+target_refresh_rate = 90.0
+
 [editable path="LoadingScreen"]

@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Classroom_escape_room_1"
+config/name="Classroom_escape_room_CAE-XR"
 run/main_scene="uid://7wsd308q3y50"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://ImageAssets/app_icon.png"
@@ -47,13 +47,14 @@ rendering_device/driver.windows="d3d12"
 renderer/rendering_method="mobile"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_2d=2
+anti_aliasing/quality/msaa_3d=2
 anti_aliasing/quality/use_debanding=true
 
 [xr]
 
 openxr/enabled=true
 openxr/reference_space=2
-openxr/foveation_level=3
-openxr/foveation_dynamic=true
+openxr/foveation_level=1
 shaders/enabled=true
 openxr/extensions/meta/color_space/starting_color_space=3
