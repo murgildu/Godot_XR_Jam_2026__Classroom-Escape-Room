@@ -422,7 +422,8 @@ tree_root = SubResource("AnimationNodeBlendTree_fnrss")
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
 
 [node name="MovementTurn" parent="XROrigin3D/RightHand/XRToolsCollisionHand" index="2" unique_id=1373085301 instance=ExtResource("4_vjwdw")]
-turn_mode = 2
+turn_mode = 1
+smooth_turn_speed = 1.0
 
 [node name="MovementCrouch" parent="XROrigin3D/RightHand/XRToolsCollisionHand" index="3" unique_id=1180490529 instance=ExtResource("8_hcvgn")]
 crouch_button_action = "ax_button"
