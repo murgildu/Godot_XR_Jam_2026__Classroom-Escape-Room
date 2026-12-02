@@ -372,7 +372,7 @@ tree_root = SubResource("AnimationNodeBlendTree_goulq")
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
 
 [node name="MovementDirect" parent="XROrigin3D/LeftHand/XRToolsCollisionHand" index="2" unique_id=1154647219 instance=ExtResource("6_k2vij")]
-strafe = true
+max_speed = 2.0
 
 [node name="RightHand" parent="XROrigin3D" index="2"]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0.5, 1, -0.5)
