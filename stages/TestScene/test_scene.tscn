@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://njx823gyk04n" path="res://addons/godot-xr-tools/hands/scenes/highpoly/left_hand.tscn" id="3_k0h4b"]
 [ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="4_vjwdw"]
 [ext_resource type="PackedScene" uid="uid://raeeicvvindd" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_hand.tscn" id="5_7eb3l"]
+[ext_resource type="PackedScene" uid="uid://fiul51tsyoop" path="res://addons/godot-xr-tools/functions/function_teleport.tscn" id="5_agcal"]
 [ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="5_k2vij"]
 [ext_resource type="PackedScene" uid="uid://bl2nuu3qhlb5k" path="res://addons/godot-xr-tools/functions/movement_direct.tscn" id="6_k2vij"]
 [ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="7_xmli6"]
@@ -371,10 +372,12 @@ bones/23/rotation = Quaternion(-0.018054774, 0.011455279, -0.10707501, 0.994021)
 root_node = NodePath("../Hand_Nails_L")
 tree_root = SubResource("AnimationNodeBlendTree_goulq")
 
-[node name="FunctionPickup" parent="XROrigin3D/LeftHand/XRToolsCollisionHand" index="1" unique_id=2060578689 instance=ExtResource("5_k2vij")]
+[node name="FunctionTeleport" parent="XROrigin3D/LeftHand/XRToolsCollisionHand" index="1" unique_id=1045435730 instance=ExtResource("5_agcal")]
+
+[node name="FunctionPickup" parent="XROrigin3D/LeftHand/XRToolsCollisionHand" index="2" unique_id=2060578689 instance=ExtResource("5_k2vij")]
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
 
-[node name="MovementDirect" parent="XROrigin3D/LeftHand/XRToolsCollisionHand" index="2" unique_id=1154647219 instance=ExtResource("6_k2vij")]
+[node name="MovementDirect" parent="XROrigin3D/LeftHand/XRToolsCollisionHand" index="3" unique_id=1154647219 instance=ExtResource("6_k2vij")]
 max_speed = 2.0
 
 [node name="RightHand" parent="XROrigin3D" index="2"]
