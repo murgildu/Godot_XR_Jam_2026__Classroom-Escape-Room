@@ -759,7 +759,7 @@ mesh = SubResource("ArrayMesh_rv6kf")
 [node name="Label3D2" type="Label3D" parent="ModularExponentiationMachine/SnapTree/instruction_panel2/instruction_panel/instruction_faceOn2" index="0" unique_id=1730034903]
 transform = Transform3D(0.12, 0, 0, 0, 0.12, 0, 0, 0, 0.12, 0, 0, 0.003647536)
 text = "d=?
-a) 309197 
+a) 308197
 b) 180017
 c) 355939"
 font_size = 74
@@ -1014,7 +1014,7 @@ outline_size = 19
 [node name="Label3D3" type="Label3D" parent="professor_clipboard6" index="3" unique_id=736155530]
 transform = Transform3D(0.081864335, -4.440892e-16, 3.5527137e-15, -2.220446e-16, 0.11102562, -1.1812909e-22, -1.0692668e-15, -4.440892e-16, 0.44498956, 0, 0.07191086, 0.012457848)
 text = "z=442283
-d=309197"
+d=308197"
 font_size = 60
 outline_size = 19
 
