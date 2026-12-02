@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://qbmx03iibuuu" path="res://addons/godot-xr-tools/staging/scene_base.tscn" id="1_ksdjk"]
 [ext_resource type="Texture2D" uid="uid://duhvw5pve1s00" path="res://assets/misc/pattern.png" id="2_3sq17"]
 [ext_resource type="PackedScene" uid="uid://yrg5yt0yvc1q" path="res://addons/godot-xr-tools/hands/scenes/collision/collision_hand.tscn" id="2_6xys3"]
+[ext_resource type="PackedScene" uid="uid://cc6ngdqie8o8c" path="res://addons/godot-xr-tools/effects/vignette.tscn" id="2_aegi8"]
 [ext_resource type="PackedScene" uid="uid://njx823gyk04n" path="res://addons/godot-xr-tools/hands/scenes/highpoly/left_hand.tscn" id="3_k0h4b"]
 [ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="4_vjwdw"]
 [ext_resource type="PackedScene" uid="uid://raeeicvvindd" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_hand.tscn" id="5_7eb3l"]
@@ -280,7 +281,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.614398)
 [node name="XRCamera3D" parent="XROrigin3D" index="0"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, -0.042143285)
 
-[node name="GameOverScreen" type="MeshInstance3D" parent="XROrigin3D/XRCamera3D" index="0" unique_id=1799325823]
+[node name="Vignette" parent="XROrigin3D/XRCamera3D" index="0" unique_id=1272080464 instance=ExtResource("2_aegi8")]
+
+[node name="GameOverScreen" type="MeshInstance3D" parent="XROrigin3D/XRCamera3D" index="1" unique_id=1799325823]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.5)
 visible = false
 cast_shadow = 0
@@ -297,7 +300,7 @@ text = "GAME_OVER"
 font_size = 44
 outline_size = 4
 
-[node name="YouWinScreen" type="MeshInstance3D" parent="XROrigin3D/XRCamera3D" index="1" unique_id=706859781]
+[node name="YouWinScreen" type="MeshInstance3D" parent="XROrigin3D/XRCamera3D" index="2" unique_id=706859781]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.5)
 visible = false
 cast_shadow = 0
@@ -314,7 +317,7 @@ text = "GAME_WON"
 font_size = 44
 outline_size = 4
 
-[node name="InspectionMessage" type="MeshInstance3D" parent="XROrigin3D/XRCamera3D" index="2" unique_id=1285626280]
+[node name="InspectionMessage" type="MeshInstance3D" parent="XROrigin3D/XRCamera3D" index="3" unique_id=1285626280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17763972, -1.6)
 visible = false
 cast_shadow = 0
