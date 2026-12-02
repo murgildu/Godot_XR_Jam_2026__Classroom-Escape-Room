@@ -2,7 +2,7 @@ extends Node3D
 
 enum Phase { IDLE, WAITING, WARNING, RESULT, STOPPED }
 
-const MAX_INSPECTIONS := 2
+const MAX_INSPECTIONS := 0
 const WARNING_SECONDS := 12.0
 const PENALTY_SECONDS := 180.0
 const RESULT_SECONDS := 10.0
